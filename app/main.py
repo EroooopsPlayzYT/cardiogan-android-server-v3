@@ -53,8 +53,8 @@ class GraphWidget(Widget):
 
 class PPGECGApp(App):
     def build(self):
-        # Localhost for testing on the same device. Change this when deploying to cloud!
-        self.server_url = "http://127.0.0.1:8000/predict" 
+        # Pointing to the live, publicly forwarded GitHub Codespace port
+        self.server_url = "https://studious-space-enigma-45w6794w65qc76vj-8000.app.github.dev/predict" 
 
         layout = BoxLayout(orientation='vertical', padding=10, spacing=10)
         
