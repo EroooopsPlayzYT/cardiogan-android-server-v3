@@ -1,0 +1,17 @@
+{
+  "name": "CardioPPG Codespace",
+  "image": "mcr.microsoft.com/devcontainers/python:3.10",
+  "features": {
+    "ghcr.io/devcontainers/features/nvidia-cuda:1": {
+      "installCudnn": true
+    }
+  },
+  "postCreateCommand": "python3 -m pip install fastapi uvicorn pydantic numpy onedrivedownloader && cd backend && python3 download_models.py",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  }
+}
